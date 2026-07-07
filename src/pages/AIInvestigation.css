@@ -1,0 +1,247 @@
+.ai-score-container {
+  width: 100%;
+  padding: 2rem;
+  color: white;
+  animation: fadeIn 0.4s ease-out;
+}
+
+.ai-score-header {
+  margin-bottom: 2.5rem;
+}
+
+.ai-score-title {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #60a5fa, #3b82f6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.ai-score-subtitle {
+  color: #94a3b8;
+  font-size: 1.1rem;
+}
+
+/* Main Scorecard */
+.main-scorecard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: linear-gradient(135deg, rgba(30, 41, 59, 0.9) 0%, rgba(15, 23, 42, 0.95) 100%);
+  border: 1px solid rgba(59, 130, 246, 0.3);
+  border-radius: 1.5rem;
+  padding: 2.5rem 3rem;
+  margin-bottom: 3rem;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3), 0 0 20px rgba(59, 130, 246, 0.1);
+  position: relative;
+  overflow: hidden;
+}
+
+.main-scorecard::before {
+  content: '';
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(59, 130, 246, 0.05) 0%, transparent 50%);
+  z-index: 0;
+  animation: pulseBg 10s linear infinite;
+}
+
+@keyframes pulseBg {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+  100% { transform: scale(1); }
+}
+
+.scorecard-left, .scorecard-right {
+  position: relative;
+  z-index: 1;
+}
+
+.scorecard-left {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+}
+
+.scorecard-icon-bg {
+  width: 90px;
+  height: 90px;
+  background: rgba(59, 130, 246, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(59, 130, 246, 0.2);
+  box-shadow: 0 0 15px rgba(59, 130, 246, 0.2);
+}
+
+.scorecard-text h3 {
+  font-size: 1.8rem;
+  margin: 0 0 0.5rem 0;
+  color: white;
+}
+
+.scorecard-text p {
+  color: #94a3b8;
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.scorecard-right {
+  display: flex;
+  gap: 3rem;
+  align-items: center;
+}
+
+.grade-box, .score-box {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+
+.grade-label, .score-label {
+  color: #94a3b8;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.25rem;
+}
+
+.grade-value {
+  font-size: 4rem;
+  font-weight: 800;
+  color: #10b981;
+  line-height: 1;
+  text-shadow: 0 0 20px rgba(16, 185, 129, 0.3);
+}
+
+.score-value-container {
+  display: flex;
+  align-items: baseline;
+}
+
+.score-value {
+  font-size: 4rem;
+  font-weight: 800;
+  color: #60a5fa;
+  line-height: 1;
+  text-shadow: 0 0 20px rgba(96, 165, 250, 0.3);
+}
+
+.score-max {
+  font-size: 1.5rem;
+  color: #64748b;
+  margin-left: 0.25rem;
+  font-weight: 600;
+}
+
+/* Indices Grid */
+.indices-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1.5rem;
+}
+
+.index-card {
+  background: rgba(30, 41, 59, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 1.25rem;
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  backdrop-filter: blur(10px);
+  transition: transform 0.2s, box-shadow 0.2s;
+  position: relative;
+  overflow: hidden;
+}
+
+.index-card:hover {
+  transform: translateY(-5px);
+  background: rgba(30, 41, 59, 0.8);
+  box-shadow: 0 10px 20px -5px rgba(0, 0, 0, 0.3);
+  border-color: rgba(255, 255, 255, 0.15);
+}
+
+.index-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.25rem;
+}
+
+.index-icon-wrapper {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.index-value {
+  font-size: 1.75rem;
+  font-weight: 700;
+}
+
+.index-card-body {
+  flex-grow: 1;
+  margin-bottom: 1.5rem;
+}
+
+.index-card-body h4 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.1rem;
+  color: white;
+}
+
+.index-card-body p {
+  margin: 0;
+  color: #94a3b8;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.index-progress-container {
+  width: 100%;
+}
+
+.index-progress-bg {
+  width: 100%;
+  height: 8px;
+  background: rgba(0, 0, 0, 0.3);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.index-progress-fill {
+  height: 100%;
+  border-radius: 4px;
+  transition: width 1s ease-in-out;
+}
+
+@media (max-width: 1024px) {
+  .main-scorecard {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2rem;
+  }
+  .scorecard-right {
+    width: 100%;
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 768px) {
+  .scorecard-right {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+  }
+  .grade-box, .score-box {
+    align-items: flex-start;
+  }
+}

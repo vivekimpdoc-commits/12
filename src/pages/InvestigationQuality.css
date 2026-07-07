@@ -1,0 +1,204 @@
+.quality-container {
+  width: 100%;
+  padding: 2rem;
+  color: white;
+  animation: fadeIn 0.4s ease-out;
+}
+
+.quality-header {
+  margin-bottom: 2.5rem;
+}
+
+.quality-title {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #f87171, #ef4444);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.quality-subtitle {
+  color: #94a3b8;
+  font-size: 1.1rem;
+}
+
+/* Overview Panel */
+.deficiency-overview {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  background: rgba(239, 68, 68, 0.05);
+  border: 1px solid rgba(239, 68, 68, 0.2);
+  border-radius: 1rem;
+  padding: 2rem;
+  margin-bottom: 3rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.deficiency-overview::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  background: #ef4444;
+}
+
+.deficiency-icon-bg {
+  width: 70px;
+  height: 70px;
+  background: rgba(239, 68, 68, 0.1);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.deficiency-text {
+  flex-grow: 1;
+}
+
+.deficiency-text h3 {
+  color: #f87171;
+  font-size: 1.4rem;
+  margin: 0 0 0.5rem 0;
+}
+
+.deficiency-text p {
+  color: #cbd5e1;
+  margin: 0;
+  font-size: 1rem;
+  max-width: 800px;
+  line-height: 1.5;
+}
+
+.export-report-btn {
+  background: rgba(239, 68, 68, 0.15);
+  color: #fca5a5;
+  border: 1px solid rgba(239, 68, 68, 0.3);
+  padding: 0.75rem 1.5rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  flex-shrink: 0;
+}
+
+.export-report-btn:hover {
+  background: #ef4444;
+  color: white;
+}
+
+.section-heading {
+  font-size: 1.25rem;
+  color: white;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 0.75rem;
+}
+
+/* Flaws Grid */
+.flaws-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.flaw-card {
+  background: rgba(30, 41, 59, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  backdrop-filter: blur(10px);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.flaw-card:hover {
+  transform: translateY(-4px);
+  background: rgba(30, 41, 59, 0.9);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2);
+  border-color: rgba(255, 255, 255, 0.1);
+}
+
+.flaw-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.25rem;
+}
+
+.flaw-icon-wrapper {
+  width: 54px;
+  height: 54px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.flaw-count {
+  font-size: 1.75rem;
+  font-weight: 700;
+  display: flex;
+  align-items: baseline;
+  gap: 0.25rem;
+}
+
+.flaw-count-label {
+  font-size: 0.85rem;
+  color: #94a3b8;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+.flaw-card-body {
+  flex-grow: 1;
+  margin-bottom: 1.5rem;
+}
+
+.flaw-card-body h4 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1.2rem;
+}
+
+.flaw-card-body p {
+  margin: 0;
+  color: #94a3b8;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.flaw-card-footer {
+  margin-top: auto;
+}
+
+.view-cases-btn {
+  width: 100%;
+  background: transparent;
+  border: 1px solid;
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.view-cases-btn:hover {
+  background: rgba(255, 255, 255, 0.05);
+}
+
+@media (max-width: 768px) {
+  .deficiency-overview {
+    flex-direction: column;
+    text-align: center;
+  }
+  .export-report-btn {
+    width: 100%;
+  }
+}

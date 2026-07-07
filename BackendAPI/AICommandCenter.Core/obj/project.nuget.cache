@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "QPQB0AXpbBwISHl6+3s9UZw6rzjrvIlLvMGnRF0kCZ11vIyDFV1O6fjz2HKv3dwOKnLexV3RwZWIGhzEzNUQIg==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\DELL\\OneDrive\\Desktop\\AI topic for html\\12\\BackendAPI\\AICommandCenter.Core\\AICommandCenter.Core.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\DELL\\.nuget\\packages\\microsoft.netcore.app.ref\\5.0.0\\microsoft.netcore.app.ref.5.0.0.nupkg.sha512",
+    "C:\\Users\\DELL\\.nuget\\packages\\microsoft.windowsdesktop.app.ref\\5.0.0\\microsoft.windowsdesktop.app.ref.5.0.0.nupkg.sha512",
+    "C:\\Users\\DELL\\.nuget\\packages\\microsoft.aspnetcore.app.ref\\5.0.0\\microsoft.aspnetcore.app.ref.5.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}

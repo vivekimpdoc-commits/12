@@ -1,0 +1,196 @@
+.ranking-container {
+  width: 100%;
+  padding: 2rem;
+  color: white;
+  animation: fadeIn 0.4s ease-out;
+}
+
+.ranking-header {
+  margin-bottom: 2.5rem;
+}
+
+.ranking-title {
+  font-size: 2rem;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+  background: linear-gradient(90deg, #fbbf24, #f59e0b);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.ranking-subtitle {
+  color: #94a3b8;
+  font-size: 1.1rem;
+}
+
+/* Grid Layout */
+.ranking-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+/* Make the specialty panels span 1 column, but on larger screens they can fit in a 3-col layout at the bottom */
+@media (min-width: 1200px) {
+  .ranking-grid {
+    grid-template-columns: repeat(6, 1fr);
+  }
+  .top-performers, .bottom-performers {
+    grid-column: span 3;
+  }
+  .specialty-panel {
+    grid-column: span 2;
+  }
+}
+
+@media (max-width: 900px) {
+  .ranking-grid {
+    grid-template-columns: 1fr;
+  }
+  .top-performers, .bottom-performers, .specialty-panel {
+    grid-column: span 1;
+  }
+}
+
+/* Panel Styles */
+.ranking-panel {
+  background: rgba(30, 41, 59, 0.6);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 1.25rem;
+  padding: 1.5rem;
+  backdrop-filter: blur(10px);
+  display: flex;
+  flex-direction: column;
+}
+
+.panel-header-custom {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 1rem;
+}
+
+.panel-header-custom h3 {
+  margin: 0;
+  font-size: 1.2rem;
+  color: white;
+}
+
+.ranking-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.ranking-item {
+  display: flex;
+  align-items: center;
+  background: rgba(15, 23, 42, 0.5);
+  padding: 1rem 1.25rem;
+  border-radius: 0.75rem;
+  border-left: 4px solid transparent;
+  transition: transform 0.2s;
+}
+
+.ranking-item:hover {
+  transform: translateX(5px);
+  background: rgba(15, 23, 42, 0.8);
+}
+
+.gold-accent { border-left-color: #fbbf24; }
+.red-accent { border-left-color: #ef4444; }
+.blue-accent { border-left-color: #3b82f6; }
+.purple-accent { border-left-color: #8b5cf6; }
+.green-accent { border-left-color: #10b981; }
+
+.rank-number {
+  width: 36px;
+  height: 36px;
+  background: rgba(251, 191, 36, 0.15);
+  color: #fbbf24;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.1rem;
+  margin-right: 1rem;
+  flex-shrink: 0;
+}
+
+.rank-number.danger {
+  background: rgba(239, 68, 68, 0.15);
+  color: #ef4444;
+}
+
+.officer-details {
+  flex-grow: 1;
+}
+
+.officer-details h4 {
+  margin: 0 0 0.25rem 0;
+  font-size: 1.1rem;
+  color: white;
+}
+
+.officer-details span {
+  color: #94a3b8;
+  font-size: 0.85rem;
+}
+
+.issue-text {
+  color: #fca5a5 !important;
+}
+
+.officer-score {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  background: rgba(251, 191, 36, 0.1);
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+}
+
+.officer-score.danger-score {
+  background: rgba(239, 68, 68, 0.1);
+}
+
+.score-val {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #fbbf24;
+  line-height: 1;
+}
+
+.danger-score .score-val {
+  color: #ef4444;
+}
+
+.score-lbl {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  color: #94a3b8;
+  margin-top: 0.25rem;
+}
+
+/* Compact Lists for Specialty Panels */
+.compact-item {
+  padding: 0.75rem 1rem;
+  justify-content: space-between;
+}
+
+.officer-metric {
+  font-weight: 600;
+  color: #cbd5e1;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 0.25rem 0.75rem;
+  border-radius: 1rem;
+  font-size: 0.9rem;
+}
+
+.highlight-green {
+  color: #34d399;
+  background: rgba(16, 185, 129, 0.1);
+}

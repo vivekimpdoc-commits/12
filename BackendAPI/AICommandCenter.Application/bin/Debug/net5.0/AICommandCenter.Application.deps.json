@@ -1,0 +1,36 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v5.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v5.0": {
+      "AICommandCenter.Application/1.0.0": {
+        "dependencies": {
+          "AICommandCenter.Core": "1.0.0"
+        },
+        "runtime": {
+          "AICommandCenter.Application.dll": {}
+        }
+      },
+      "AICommandCenter.Core/1.0.0": {
+        "runtime": {
+          "AICommandCenter.Core.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AICommandCenter.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "AICommandCenter.Core/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,104 @@
+{
+  "version": 3,
+  "targets": {
+    "net5.0": {
+      "AICommandCenter.Core/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v5.0",
+        "compile": {
+          "bin/placeholder/AICommandCenter.Core.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/AICommandCenter.Core.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "AICommandCenter.Core/1.0.0": {
+      "type": "project",
+      "path": "../AICommandCenter.Core/AICommandCenter.Core.csproj",
+      "msbuildProject": "../AICommandCenter.Core/AICommandCenter.Core.csproj"
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net5.0": [
+      "AICommandCenter.Core >= 1.0.0"
+    ]
+  },
+  "packageFolders": {
+    "C:\\Users\\DELL\\.nuget\\packages\\": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "C:\\Users\\DELL\\OneDrive\\Desktop\\AI topic for html\\12\\BackendAPI\\AICommandCenter.Application\\AICommandCenter.Application.csproj",
+      "projectName": "AICommandCenter.Application",
+      "projectPath": "C:\\Users\\DELL\\OneDrive\\Desktop\\AI topic for html\\12\\BackendAPI\\AICommandCenter.Application\\AICommandCenter.Application.csproj",
+      "packagesPath": "C:\\Users\\DELL\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\DELL\\OneDrive\\Desktop\\AI topic for html\\12\\BackendAPI\\AICommandCenter.Application\\obj\\",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "C:\\Users\\DELL\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
+      ],
+      "originalTargetFrameworks": [
+        "net5.0"
+      ],
+      "sources": {
+        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net5.0": {
+          "targetAlias": "net5.0",
+          "projectReferences": {
+            "C:\\Users\\DELL\\OneDrive\\Desktop\\AI topic for html\\12\\BackendAPI\\AICommandCenter.Core\\AICommandCenter.Core.csproj": {
+              "projectPath": "C:\\Users\\DELL\\OneDrive\\Desktop\\AI topic for html\\12\\BackendAPI\\AICommandCenter.Core\\AICommandCenter.Core.csproj"
+            }
+          }
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      }
+    },
+    "frameworks": {
+      "net5.0": {
+        "targetAlias": "net5.0",
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "downloadDependencies": [
+          {
+            "name": "Microsoft.AspNetCore.App.Ref",
+            "version": "[5.0.0, 5.0.0]"
+          },
+          {
+            "name": "Microsoft.NETCore.App.Ref",
+            "version": "[5.0.0, 5.0.0]"
+          },
+          {
+            "name": "Microsoft.WindowsDesktop.App.Ref",
+            "version": "[5.0.0, 5.0.0]"
+          }
+        ],
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\5.0.409\\RuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}
