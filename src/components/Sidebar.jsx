@@ -7,26 +7,28 @@ import {
   History, Command
 } from 'lucide-react';
 import { useNavigate } from 'react-router-dom';
+import { useTranslation } from 'react-i18next';
 
 export default function Sidebar({ isMobileMenuOpen, setIsMobileMenuOpen, activeTab, handleTabChange }) {
   const navigate = useNavigate();
+  const { t } = useTranslation();
 
   const navItems = [
-    { id: 'dashboard', label: 'Dashboard', icon: Building2 },
-    { id: 'officer-performance', label: 'Officer Performance', icon: UserCheck },
-    { id: 'investigation-analytics', label: 'Investigation Analytics', icon: LineChart },
-    { id: 'ai-investigation', label: 'AI Investigation', icon: BrainCircuit },
-    { id: 'delay-analysis', label: 'Delay Analysis', icon: Clock4 },
-    { id: 'investigation-quality', label: 'Investigation Quality', icon: CheckCircle },
-    { id: 'officer-ranking', label: 'Officer Ranking', icon: Medal },
-    { id: 'predictive-intelligence', label: 'Predictive Intelligence', icon: Radar },
-    { id: 'reports', label: 'Reports', icon: FileText },
-    { id: 'user-management', label: 'User Management', icon: Users },
-    { id: 'role-management', label: 'Role Management', icon: ShieldAlert },
-    { id: 'master-data', label: 'Master Data', icon: Database },
-    { id: 'settings', label: 'Settings', icon: SettingsIcon },
-    { id: 'audit-logs', label: 'Audit Logs', icon: History },
-    { id: 'ai-command-center', label: 'AI Command Center', icon: Command }
+    { id: 'dashboard', label: t('sidebar.dashboard'), icon: Building2 },
+    { id: 'officer-performance', label: t('sidebar.officerPerformance'), icon: UserCheck },
+    { id: 'investigation-analytics', label: t('sidebar.investigationAnalytics'), icon: LineChart },
+    { id: 'ai-investigation', label: t('sidebar.aiInvestigation'), icon: BrainCircuit },
+    { id: 'delay-analysis', label: t('sidebar.delayAnalysis'), icon: Clock4 },
+    { id: 'investigation-quality', label: t('sidebar.investigationQuality'), icon: CheckCircle },
+    { id: 'officer-ranking', label: t('sidebar.officerRanking'), icon: Medal },
+    { id: 'predictive-intelligence', label: t('sidebar.predictiveIntelligence'), icon: Radar },
+    { id: 'reports', label: t('sidebar.reports'), icon: FileText },
+    { id: 'user-management', label: t('sidebar.userManagement'), icon: Users },
+    { id: 'role-management', label: t('sidebar.roleManagement'), icon: ShieldAlert },
+    { id: 'master-data', label: t('sidebar.masterData'), icon: Database },
+    { id: 'settings', label: t('sidebar.settings'), icon: SettingsIcon },
+    { id: 'audit-logs', label: t('sidebar.auditLogs'), icon: History },
+    { id: 'ai-command-center', label: t('sidebar.aiCommandCenter'), icon: Command }
   ];
 
   return (

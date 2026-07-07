@@ -1,20 +1,23 @@
 import React from 'react';
 import { ShieldAlert, Activity, Users, Radar, Bell, Search, MapPin, Fingerprint } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 import './MainDashboard.css';
 
 export default function MainDashboard() {
+  const { t } = useTranslation();
+
   const recentAlerts = [
-    { id: 1, type: 'critical', message: 'Facial Recognition Match: Suspect #409 at Sector 4 Station.', time: 'Just Now', icon: Fingerprint },
+    { id: 1, type: 'critical', message: t('dashboard.facialDesc'), time: 'Just Now', icon: Fingerprint },
     { id: 2, type: 'warning', message: 'Unusual Crowd Gathering detected via Drone Feed 04.', time: '12 mins ago', icon: Users },
     { id: 3, type: 'info', message: 'Predictive Model updated for Zone B.', time: '1 hour ago', icon: Activity },
-    { id: 4, type: 'critical', message: 'Vehicle License Plate match (Stolen) on Highway 22.', time: '2 hours ago', icon: Search },
+    { id: 4, type: 'critical', message: t('dashboard.vehicleDesc'), time: '2 hours ago', icon: Search },
   ];
 
   return (
     <div className="main-dash-container">
       <div className="main-dash-header">
-        <h2 className="main-dash-title">AI Command Center Live Overview</h2>
-        <p className="main-dash-subtitle">Real-time artificial intelligence surveillance and investigation metrics</p>
+        <h2 className="main-dash-title">{t('sidebar.aiCommandCenter')} Live Overview</h2>
+        <p className="main-dash-subtitle">{t('header.subtitle')}</p>
       </div>
 
       {/* Top Statistics Cards */}
@@ -24,9 +27,9 @@ export default function MainDashboard() {
             <Search size={28} />
           </div>
           <div className="stat-content">
-            <h3>Active Cases</h3>
+            <h3>{t('dashboard.activeCases')}</h3>
             <p className="stat-number">1,492</p>
-            <span className="stat-label text-success">+12% resolution rate</span>
+            <span className="stat-label text-success">+12% {t('dashboard.vsLastMonth')}</span>
           </div>
         </div>
 
@@ -35,7 +38,7 @@ export default function MainDashboard() {
             <Radar size={28} />
           </div>
           <div className="stat-content">
-            <h3>AI Anomalies</h3>
+            <h3>{t('dashboard.aiAnomalies')}</h3>
             <p className="stat-number">84</p>
             <span className="stat-label text-danger">Pending Review</span>
           </div>
@@ -46,7 +49,7 @@ export default function MainDashboard() {
             <ShieldAlert size={28} />
           </div>
           <div className="stat-content">
-            <h3>Priority Alerts</h3>
+            <h3>{t('dashboard.priorityAlerts')}</h3>
             <p className="stat-number">5</p>
             <span className="stat-label">Immediate Action Required</span>
           </div>
@@ -57,7 +60,7 @@ export default function MainDashboard() {
             <MapPin size={28} />
           </div>
           <div className="stat-content">
-            <h3>Units Deployed</h3>
+            <h3>{t('dashboard.unitsDeployed')}</h3>
             <p className="stat-number">342</p>
             <span className="stat-label">Currently in field</span>
           </div>
@@ -70,7 +73,7 @@ export default function MainDashboard() {
         {/* Live Threat Feed Panel */}
         <div className="dash-panel threat-feed-panel">
           <div className="panel-header">
-            <h3><Bell size={18} /> Live Threat Feed</h3>
+            <h3><Bell size={18} /> {t('dashboard.threatFeed')}</h3>
             <div className="pulse-indicator"></div>
           </div>
           <div className="panel-content">
@@ -93,25 +96,25 @@ export default function MainDashboard() {
         {/* AI System Status Panel */}
         <div className="dash-panel insights-panel">
           <div className="panel-header">
-            <h3><Activity size={18} /> System Intelligence</h3>
+            <h3><Activity size={18} /> {t('dashboard.systemIntelligence')}</h3>
           </div>
           <div className="panel-content insights-content">
             <div className="insight-row">
-              <span className="insight-label">Facial Recognition Model:</span>
+              <span className="insight-label">{t('dashboard.facialRecognition')}:</span>
               <span className="insight-value text-success">Online (99.8% Acc)</span>
             </div>
             <div className="insight-row">
-              <span className="insight-label">Drone Surveillance Grid:</span>
+              <span className="insight-label">{t('dashboard.coreModels')}:</span>
               <span className="insight-value text-primary">Active - 42 Units</span>
             </div>
             <div className="insight-row">
-              <span className="insight-label">Predictive Crime DB:</span>
+              <span className="insight-label">{t('dashboard.modelAccuracy')}:</span>
               <span className="insight-value text-warning">Syncing... 92%</span>
             </div>
             <div className="insight-row" style={{ marginTop: '2rem' }}>
               <div className="progress-container">
                 <div className="progress-header">
-                  <span>Server Processing Load</span>
+                  <span>{t('dashboard.processingLoad')}</span>
                   <span>45%</span>
                 </div>
                 <div className="progress-bar-bg">

@@ -1,0 +1,43 @@
+{
+  "sidebar": {
+    "dashboard": "डैशबोर्ड",
+    "officerPerformance": "अधिकारी प्रदर्शन",
+    "investigationAnalytics": "अन्वेषण विश्लेषण",
+    "aiInvestigation": "एआई जांच",
+    "delayAnalysis": "विलंब विश्लेषण",
+    "investigationQuality": "जांच की गुणवत्ता",
+    "officerRanking": "अधिकारी रैंकिंग",
+    "predictiveIntelligence": "अनुमानित इंटेलिजेंस",
+    "reports": "रिपोर्ट्स",
+    "userManagement": "उपयोगकर्ता प्रबंधन",
+    "roleManagement": "भूमिका प्रबंधन",
+    "masterData": "मास्टर डेटा",
+    "settings": "सेटिंग्स",
+    "auditLogs": "ऑडिट लॉग्स",
+    "aiCommandCenter": "एआई कमांड सेंटर",
+    "logout": "लॉग आउट"
+  },
+  "header": {
+    "title": "यूपी पुलिस एआई कमांड सेंटर",
+    "subtitle": "मुख्यालय निगरानी डैशबोर्ड",
+    "search": "मामले, अधिकारी या FIR खोजें..."
+  },
+  "dashboard": {
+    "activeCases": "सक्रिय मामले",
+    "vsLastMonth": "पिछले महीने की तुलना में",
+    "aiAnomalies": "एआई विसंगतियां",
+    "priorityAlerts": "प्राथमिकता अलर्ट",
+    "unitsDeployed": "तैनात इकाइयां",
+    "threatFeed": "लाइव थ्रेट फीड",
+    "systemIntelligence": "सिस्टम इंटेलिजेंस",
+    "facialRecognition": "फेशियल रिकग्निशन मैच",
+    "facialDesc": "चारबाग स्टेशन पर सीसीटीवी में संदिग्ध मैच",
+    "suspiciousVehicle": "संदिग्ध वाहन गतिविधि",
+    "vehicleDesc": "ANPR द्वारा कई सीमा पार करने की सूचना",
+    "evidenceMismatch": "साक्ष्य विसंगति",
+    "evidenceDesc": "FIR #204 के गवाह के बयान में समय की विसंगति",
+    "coreModels": "सक्रिय कोर मॉडल",
+    "modelAccuracy": "मॉडल सटीकता",
+    "processingLoad": "प्रोसेसिंग लोड"
+  }
+}

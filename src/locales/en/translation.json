@@ -1,0 +1,43 @@
+{
+  "sidebar": {
+    "dashboard": "Dashboard",
+    "officerPerformance": "Officer Performance",
+    "investigationAnalytics": "Investigation Analytics",
+    "aiInvestigation": "AI Investigation",
+    "delayAnalysis": "Delay Analysis",
+    "investigationQuality": "Investigation Quality",
+    "officerRanking": "Officer Ranking",
+    "predictiveIntelligence": "Predictive Intelligence",
+    "reports": "Reports",
+    "userManagement": "User Management",
+    "roleManagement": "Role Management",
+    "masterData": "Master Data",
+    "settings": "Settings",
+    "auditLogs": "Audit Logs",
+    "aiCommandCenter": "AI Command Center",
+    "logout": "Logout"
+  },
+  "header": {
+    "title": "UP Police AI Command Center",
+    "subtitle": "Headquarters Monitoring Dashboard",
+    "search": "Search case files, officers, or FIRs..."
+  },
+  "dashboard": {
+    "activeCases": "Active Cases",
+    "vsLastMonth": "vs last month",
+    "aiAnomalies": "AI Anomalies",
+    "priorityAlerts": "Priority Alerts",
+    "unitsDeployed": "Units Deployed",
+    "threatFeed": "Live Threat Feed",
+    "systemIntelligence": "System Intelligence",
+    "facialRecognition": "Facial Recognition Match",
+    "facialDesc": "Suspect match on CCTV at Charbagh Station",
+    "suspiciousVehicle": "Suspicious Vehicle Activity",
+    "vehicleDesc": "Multiple border crossings flagged by ANPR",
+    "evidenceMismatch": "Evidence Inconsistency",
+    "evidenceDesc": "Time discrepancy found in FIR #204 witness statement",
+    "coreModels": "Core Models Active",
+    "modelAccuracy": "Model Accuracy",
+    "processingLoad": "Processing Load"
+  }
+}
